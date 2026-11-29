@@ -1,8 +1,8 @@
 {
   "username": "luscaarmstrong1",
   "source": "https://github.com/users/luscaarmstrong1/contributions",
-  "period_start": "2025-11-23",
-  "period_end": "2026-11-28",
+  "period_start": "2025-11-30",
+  "period_end": "2026-11-29",
   "streak_policy": "Calendar ending date, or previous day if ending date has zero contributions.",
   "statistics": {
     "total": 294,
@@ -11,9 +11,9 @@
     "longest_streak": 9,
     "best_day": "2026-10-19",
     "best_day_count": 26,
-    "daily_average": 0.79,
+    "daily_average": 0.81,
     "active_days": 55,
-    "active_percentage": 14.82,
+    "active_percentage": 15.07,
     "most_active_month": "2026-10",
     "monthly_totals": {
       "2025-11": 0,
@@ -32,41 +32,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1884,6 +1849,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
